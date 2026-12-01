@@ -1,0 +1,2487 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>No-Nonsense Indian Fat-Loss Coaching Playbook</title>
+  <style>
+    /* ==========================================================================
+       DESIGN TOKENS & THEME VARIABLES (100% OFFLINE VANILLA CSS, ZERO STORAGE)
+       ========================================================================== */
+    :root {
+      --bg-app: #f4f6f9;
+      --bg-sidebar: #ffffff;
+      --bg-topbar: rgba(255, 255, 255, 0.94);
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --bg-hover: #e8eef5;
+      --border-color: #e2e8f0;
+      --border-strong: #cbd5e1;
+
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+
+      --accent: #0f766e;
+      --accent-hover: #0d9488;
+      --accent-soft: #ccfbf1;
+      --accent-text: #115e59;
+
+      /* Semantic Colors */
+      --green-bg: #dcfce7;
+      --green-text: #166534;
+      --green-border: #86efac;
+
+      --red-bg: #fee2e2;
+      --red-text: #991b1b;
+      --red-border: #fca5a5;
+
+      --amber-bg: #fef3c7;
+      --amber-text: #92400e;
+      --amber-border: #fcd34d;
+
+      --teal-bg: #ccfbf1;
+      --teal-text: #115e59;
+      --teal-border: #5eead4;
+
+      --blue-bg: #dbeafe;
+      --blue-text: #1e40af;
+      --blue-border: #93c5fd;
+
+      --purple-bg: #f3e8ff;
+      --purple-text: #6b21a8;
+      --purple-border: #d8b4fe;
+
+      --yt-red: #dc2626;
+      --yt-red-hover: #b91c1c;
+
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.07);
+      --shadow-lg: 0 10px 25px rgba(15, 23, 42, 0.12);
+
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --sidebar-width: 276px;
+      --topbar-height: 66px;
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --bg-app: #0b1120;
+      --bg-sidebar: #111827;
+      --bg-topbar: rgba(17, 24, 39, 0.94);
+      --bg-card: #161f32;
+      --bg-subtle: #1e293b;
+      --bg-hover: #263449;
+      --border-color: #293548;
+      --border-strong: #3b4b63;
+
+      --text-primary: #f1f5f9;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+
+      --accent: #14b8a6;
+      --accent-hover: #2dd4bf;
+      --accent-soft: rgba(20, 184, 166, 0.16);
+      --accent-text: #5eead4;
+
+      --green-bg: rgba(34, 197, 94, 0.15);
+      --green-text: #4ade80;
+      --green-border: rgba(34, 197, 94, 0.35);
+
+      --red-bg: rgba(239, 68, 68, 0.15);
+      --red-text: #fca5a5;
+      --red-border: rgba(239, 68, 68, 0.38);
+
+      --amber-bg: rgba(245, 158, 11, 0.15);
+      --amber-text: #fcd34d;
+      --amber-border: rgba(245, 158, 11, 0.36);
+
+      --teal-bg: rgba(20, 184, 166, 0.15);
+      --teal-text: #2dd4bf;
+      --teal-border: rgba(20, 184, 166, 0.35);
+
+      --blue-bg: rgba(59, 130, 246, 0.15);
+      --blue-text: #93c5fd;
+      --blue-border: rgba(59, 130, 246, 0.35);
+
+      --purple-bg: rgba(168, 85, 247, 0.15);
+      --purple-text: #d8b4fe;
+      --purple-border: rgba(168, 85, 247, 0.35);
+
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.4);
+      --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    /* ==========================================================================
+       RESET & BASE
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-app);
+      color: var(--text-primary);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    button, input, select {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+
+    button { cursor: pointer; }
+    a { color: inherit; text-decoration: none; }
+
+    mark {
+      background: var(--amber-bg);
+      color: var(--amber-text);
+      padding: 0 3px;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+
+    /* ==========================================================================
+       2-COLUMN APP SHELL (LEFT SIDEBAR + MAIN CONTENT)
+       ========================================================================== */
+    .app-shell {
+      display: flex;
+      min-height: 100vh;
+    }
+
+    .left-sidebar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: var(--sidebar-width);
+      background: var(--bg-sidebar);
+      border-right: 1px solid var(--border-color);
+      display: flex;
+      flex-direction: column;
+      z-index: 60;
+      transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s ease;
+    }
+
+    .sidebar-brand {
+      padding: 16px 16px 14px;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent), #0284c7);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-weight: 800;
+      font-size: 0.95rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .brand-title {
+      font-weight: 800;
+      font-size: 0.9rem;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-subtitle {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .sidebar-close-btn {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      width: 34px;
+      height: 34px;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-secondary);
+    }
+
+    .sidebar-nav {
+      flex: 1;
+      overflow-y: auto;
+      padding: 12px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .nav-label {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      font-weight: 700;
+      padding: 6px 10px 4px;
+    }
+
+    .nav-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9px 10px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 0.83rem;
+      font-weight: 600;
+      text-align: left;
+      transition: all 0.16s ease;
+    }
+
+    .nav-btn:hover {
+      background: var(--bg-hover);
+      color: var(--text-primary);
+    }
+
+    .nav-btn.active {
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      border-color: var(--teal-border);
+    }
+
+    .nav-num {
+      margin-left: auto;
+      font-size: 0.68rem;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .nav-btn.active .nav-num {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .sidebar-footer {
+      padding: 12px;
+      border-top: 1px solid var(--border-color);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .offline-pill {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.72rem;
+      color: var(--green-text);
+      background: var(--green-bg);
+      border: 1px solid var(--green-border);
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+
+    .offline-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #22c55e;
+      flex-shrink: 0;
+    }
+
+    .sidebar-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+
+    .sidebar-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.5);
+      backdrop-filter: blur(2px);
+      z-index: 55;
+    }
+
+    .sidebar-backdrop.open { display: block; }
+
+    /* MAIN CONTENT WRAPPER */
+    .main-shell {
+      flex: 1;
+      margin-left: var(--sidebar-width);
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    /* STICKY TOPBAR */
+    .topbar {
+      position: sticky;
+      top: 0;
+      min-height: var(--topbar-height);
+      background: var(--bg-topbar);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 10px 24px;
+      z-index: 45;
+    }
+
+    .menu-toggle-btn {
+      display: none;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      width: 38px;
+      height: 38px;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-primary);
+      flex-shrink: 0;
+    }
+
+    .search-box {
+      flex: 1;
+      min-width: 220px;
+      max-width: 520px;
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      width: 16px;
+      height: 16px;
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      height: 38px;
+      padding: 0 34px 0 35px;
+      border-radius: 10px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      font-size: 0.87rem;
+      outline: none;
+      transition: all 0.16s ease;
+    }
+
+    .search-input:focus {
+      background: var(--bg-card);
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 7px;
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      border: none;
+      background: var(--bg-hover);
+      color: var(--text-secondary);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+
+    .search-clear.visible { display: flex; }
+
+    .topbar-right {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* MAIN CONTENT CONTAINER */
+    .content-container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 26px 24px 72px;
+    }
+
+    /* ==========================================================================
+       BUTTONS, BADGES, CARDS & TYPOGRAPHY
+       ========================================================================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 9px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      font-size: 0.82rem;
+      font-weight: 600;
+      transition: all 0.16s ease;
+      white-space: nowrap;
+    }
+
+    .btn:hover {
+      background: var(--bg-hover);
+      border-color: var(--border-strong);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      color: #ffffff;
+    }
+
+    .btn-sm {
+      padding: 6px 10px;
+      font-size: 0.77rem;
+      border-radius: 8px;
+    }
+
+    .btn-yt {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 13px;
+      border-radius: 9px;
+      background: var(--yt-red);
+      color: #ffffff !important;
+      font-size: 0.8rem;
+      font-weight: 700;
+      border: 1px solid var(--yt-red);
+      transition: background-color 0.15s ease, transform 0.12s ease;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-yt:hover {
+      background: var(--yt-red-hover);
+      transform: translateY(-1px);
+    }
+
+    .section-block {
+      margin-bottom: 36px;
+      scroll-margin-top: 84px;
+    }
+
+    .section-header {
+      margin-bottom: 18px;
+    }
+
+    .section-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-text);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 7px;
+    }
+
+    .section-title {
+      font-size: 1.56rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.22;
+      margin-bottom: 5px;
+    }
+
+    .section-desc {
+      font-size: 0.93rem;
+      color: var(--text-secondary);
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 16px;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .card-title {
+      font-size: 1.08rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .subcard {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 14px;
+    }
+
+    .subcard h4 {
+      font-size: 0.94rem;
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+
+    .subcard p, .subcard li {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+    }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+
+    .badge-green { background: var(--green-bg); color: var(--green-text); border-color: var(--green-border); }
+    .badge-red { background: var(--red-bg); color: var(--red-text); border-color: var(--red-border); }
+    .badge-amber { background: var(--amber-bg); color: var(--amber-text); border-color: var(--amber-border); }
+    .badge-teal { background: var(--teal-bg); color: var(--teal-text); border-color: var(--teal-border); }
+    .badge-blue { background: var(--blue-bg); color: var(--blue-text); border-color: var(--blue-border); }
+    .badge-purple { background: var(--purple-bg); color: var(--purple-text); border-color: var(--purple-border); }
+
+    .callout {
+      padding: 13px 15px;
+      border-radius: var(--radius-md);
+      border-left: 4px solid var(--accent);
+      background: var(--accent-soft);
+      color: var(--text-primary);
+      font-size: 0.88rem;
+      margin-top: 12px;
+    }
+
+    .callout-amber { border-left-color: #d97706; background: var(--amber-bg); }
+    .callout-red { border-left-color: #dc2626; background: var(--red-bg); }
+
+    .clean-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .clean-list li {
+      position: relative;
+      padding-left: 16px;
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+    }
+
+    .clean-list li::before {
+      content: "•";
+      position: absolute;
+      left: 3px;
+      color: var(--accent);
+      font-weight: 900;
+    }
+
+    .clean-list li strong { color: var(--text-primary); }
+
+    /* ==========================================================================
+       FORMS, TABLES, KPI TILES & CHECKLISTS
+       ========================================================================== */
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+      gap: 12px;
+      align-items: end;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .form-group label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .input-control {
+      height: 40px;
+      padding: 0 11px;
+      border-radius: 9px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      font-size: 0.88rem;
+      outline: none;
+      width: 100%;
+    }
+
+    .input-control:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .unit-toggle {
+      display: inline-flex;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      padding: 2px;
+      gap: 2px;
+    }
+
+    .unit-btn {
+      padding: 2px 7px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      border-radius: 4px;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+    }
+
+    .unit-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .ft-in-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+
+    .kpi-tile {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .kpi-label {
+      font-size: 0.71rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+
+    .kpi-value {
+      font-size: 1.24rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      letter-spacing: -0.02em;
+    }
+
+    .kpi-sub {
+      font-size: 0.76rem;
+      color: var(--text-secondary);
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+      text-align: left;
+    }
+
+    th {
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      font-weight: 700;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border-color);
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border-color);
+      color: var(--text-secondary);
+      vertical-align: top;
+    }
+
+    tr:last-child td { border-bottom: none; }
+    td strong { color: var(--text-primary); }
+
+    .checklist {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .check-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      cursor: pointer;
+      font-size: 0.86rem;
+      user-select: none;
+    }
+
+    .check-row:hover { border-color: var(--accent); }
+
+    .check-row input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .check-row.checked span {
+      text-decoration: line-through;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       WORKOUT 4-BUTTON BAR & SINGLE ACTIVE GROUP (COMPACT — NO STACKING)
+       ========================================================================== */
+    .demo-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .demo-filter-btn {
+      padding: 9px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      font-size: 0.83rem;
+      font-weight: 700;
+      transition: all 0.16s ease;
+    }
+
+    .demo-filter-btn:hover {
+      background: var(--bg-hover);
+      color: var(--text-primary);
+    }
+
+    .demo-filter-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .demo-group-wrapper {
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      background: var(--bg-card);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+      scroll-margin-top: 84px;
+    }
+
+    .demo-group-wrapper.hidden-group { display: none; }
+
+    .demo-group-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .demo-group-title {
+      font-size: 1.14rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .exercise-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 11px;
+    }
+
+    .ex-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .ex-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      line-height: 1.3;
+    }
+
+    .ex-cue {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    .caution-box {
+      background: var(--red-bg);
+      border: 1px solid var(--red-border);
+      border-left: 4px solid #dc2626;
+      border-radius: 9px;
+      padding: 10px 12px;
+      font-size: 0.81rem;
+      color: var(--text-primary);
+      line-height: 1.45;
+    }
+
+    .caution-box strong {
+      color: var(--red-text);
+      display: block;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 2px;
+    }
+
+    /* Inline Seniors & 50+ Safety Hub (Lives INSIDE Section 5) */
+    .seniors-inline-hub {
+      background: var(--bg-card);
+      border: 2px solid var(--amber-border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      margin-top: 18px;
+      box-shadow: var(--shadow-md);
+      scroll-margin-top: 84px;
+    }
+
+    .never-do-card {
+      background: var(--red-bg);
+      border: 1px solid var(--red-border);
+      border-left: 5px solid #dc2626;
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      margin-bottom: 14px;
+    }
+
+    .never-do-title {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: var(--red-text);
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .never-do-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.84rem;
+      color: var(--text-primary);
+    }
+
+    .never-do-list li {
+      padding-left: 18px;
+      position: relative;
+      line-height: 1.45;
+    }
+
+    .never-do-list li::before {
+      content: "✕";
+      position: absolute;
+      left: 0;
+      color: var(--red-text);
+      font-weight: 900;
+    }
+
+    /* Search Results Panel */
+    .search-results-panel {
+      display: none;
+      background: var(--bg-card);
+      border: 1px solid var(--accent);
+      border-radius: var(--radius-lg);
+      padding: 16px 18px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .search-results-panel.open { display: block; }
+
+    .search-results-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .search-results-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      max-height: 360px;
+      overflow-y: auto;
+    }
+
+    .search-hit {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 11px 13px;
+      border-radius: 10px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+    }
+
+    .search-hit-title { font-weight: 700; font-size: 0.88rem; margin-bottom: 3px; }
+    .search-hit-snippet { font-size: 0.8rem; color: var(--text-secondary); }
+
+    @keyframes highlightFlash {
+      0% { box-shadow: 0 0 0 0 rgba(20, 184, 166, 0.7); }
+      50% { box-shadow: 0 0 0 8px rgba(20, 184, 166, 0.25); }
+      100% { box-shadow: 0 0 0 0 rgba(20, 184, 166, 0); }
+    }
+
+    .flash-focus {
+      animation: highlightFlash 1.4s ease;
+      border-color: var(--accent) !important;
+    }
+
+    /* Toast */
+    .toast-container {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 999;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      pointer-events: none;
+    }
+
+    .toast {
+      background: var(--text-primary);
+      color: var(--bg-card);
+      padding: 10px 15px;
+      border-radius: 10px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      pointer-events: auto;
+    }
+
+    /* ==========================================================================
+       RESPONSIVE BREAKPOINTS
+       ========================================================================== */
+    @media (max-width: 960px) {
+      .left-sidebar { transform: translateX(-100%); }
+      .left-sidebar.open { transform: translateX(0); }
+      .sidebar-close-btn, .menu-toggle-btn { display: inline-flex; }
+      .main-shell { margin-left: 0; }
+      .topbar { padding: 8px 14px; }
+      .content-container { padding: 18px 14px 56px; }
+      .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 640px) {
+      .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+      .section-title { font-size: 1.32rem; }
+      .hide-sm { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Mobile Backdrop for Left Sidebar Drawer -->
+  <div id="sidebarBackdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <!-- ======================================================================
+         LEFT NAVIGATION SIDEBAR (CLEAN 7 SECTIONS, SCROLL-SYNCED)
+         ====================================================================== -->
+    <aside id="leftSidebar" class="left-sidebar" aria-label="Playbook Navigation">
+      <div class="sidebar-brand">
+        <div class="brand-logo">
+          <div class="brand-icon">FL</div>
+          <div>
+            <div class="brand-title">Indian Fat-Loss Playbook</div>
+            <div class="brand-subtitle">No-Nonsense Reference</div>
+          </div>
+        </div>
+        <button id="closeSidebarBtn" class="sidebar-close-btn" aria-label="Close Menu">✕</button>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebarNav">
+        <div class="nav-label">Playbook Sections</div>
+
+        <a href="#sec-myths" class="nav-btn active" data-nav-link data-sec-id="sec-myths">
+          <span>Core Philosophy &amp; Myths</span>
+          <span class="nav-num">1</span>
+        </a>
+        <a href="#sec-calculator" class="nav-btn" data-nav-link data-sec-id="sec-calculator">
+          <span>Calorie, BMI &amp; Macro Calc</span>
+          <span class="nav-num">2</span>
+        </a>
+        <a href="#sec-kitchen" class="nav-btn" data-nav-link data-sec-id="sec-kitchen">
+          <span>Kitchen, Roti &amp; Fats</span>
+          <span class="nav-num">3</span>
+        </a>
+        <a href="#sec-gender" class="nav-btn" data-nav-link data-sec-id="sec-gender">
+          <span>Male vs. Female Protocols</span>
+          <span class="nav-num">4</span>
+        </a>
+        <a href="#sec-exercise" class="nav-btn" data-nav-link data-sec-id="sec-exercise">
+          <span>Exercise, 4 Groups &amp; 50+</span>
+          <span class="nav-num">5</span>
+        </a>
+        <a href="#sec-medical" class="nav-btn" data-nav-link data-sec-id="sec-medical">
+          <span>Medical &amp; BMI 30-32 Triage</span>
+          <span class="nav-num">6</span>
+        </a>
+        <a href="#sec-tools" class="nav-btn" data-nav-link data-sec-id="sec-tools">
+          <span>Budget Tools (₹0–₹1,200)</span>
+          <span class="nav-num">7</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="offline-pill">
+          <span class="offline-dot"></span>
+          <span>100% Offline • Zero Data Stored</span>
+        </div>
+        <div class="sidebar-actions">
+          <button id="downloadHtmlBtn" class="btn btn-sm" title="Download self-contained HTML">↓ Save .html</button>
+          <button id="printBtn" class="btn btn-sm" title="Print or Save PDF">Print / PDF</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ======================================================================
+         MAIN SHELL (STICKY TOPBAR + SPACIOUS MAIN CONTENT)
+         ====================================================================== -->
+    <div class="main-shell">
+      <header class="topbar">
+        <button id="openSidebarBtn" class="menu-toggle-btn" aria-label="Open Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="globalSearch" type="text" class="search-input" placeholder="Search phulka, height, BMI, essential fats, seniors, PCOS..." autocomplete="off" />
+          <button id="clearSearchBtn" class="search-clear" aria-label="Clear Search">×</button>
+        </div>
+
+        <div class="topbar-right">
+          <button id="themeToggleBtn" class="btn" aria-label="Toggle Light or Dark Mode">
+            <span id="themeIcon">☀️</span>
+            <span id="themeLabel" class="hide-sm">Light Mode</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="content-container">
+        <!-- Live Search Results Drawer -->
+        <div id="searchResultsPanel" class="search-results-panel" aria-live="polite">
+          <div class="search-results-header">
+            <div>
+              <strong id="searchCountText">0 matches found</strong>
+              <span style="font-size:0.8rem;color:var(--text-muted);margin-left:6px;">Click Jump to go straight there</span>
+            </div>
+            <button id="closeSearchPanelBtn" class="btn btn-sm">Close</button>
+          </div>
+          <div id="searchResultsList" class="search-results-list"></div>
+        </div>
+
+        <!-- ==================================================================
+             SECTION 1: CORE PHILOSOPHY, DR. PAL'S 10 MYTHS, SLEEP & GUT
+             ================================================================== -->
+        <section id="sec-myths" class="section-block">
+          <div class="section-header">
+            <span class="section-eyebrow">Section 1 • Foundation</span>
+            <h1 class="section-title">Core Philosophy, Dr. Pal's 10 Myths, Sleep &amp; Gut</h1>
+            <p class="section-desc">Real results over gimmicks: mild calorie deficit, household protein, essential fats, daily walking, and quality sleep.</p>
+          </div>
+
+          <div class="card searchable-block" id="block-dr-pal" data-title="Dr. Pal's 10 Weight-Loss Myths Busted">
+            <div class="card-header">
+              <h2 class="card-title">Dr. Pal's 10 Weight-Loss Myths Busted</h2>
+              <a href="https://www.youtube.com/watch?v=aRBtZazXIQY" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ Watch Dr. Pal Reference Video</a>
+            </div>
+            <div class="grid-2">
+              <div class="subcard">
+                <h4>1. "All calories are the same"</h4>
+                <p>200 kcal of dal/phulka/eggs digests slowly and keeps insulin steady; 200 kcal of biscuits spikes sugar and triggers cravings.</p>
+              </div>
+              <div class="subcard">
+                <h4>2. "You need a gym to lose weight"</h4>
+                <p>Daily <strong>NEAT</strong> (walking, stairs, chores, post-meal walks) burns far more weekly calories than 45 mins in a gym followed by sitting all day.</p>
+              </div>
+              <div class="subcard">
+                <h4>3. "Protein makes you bulky"</h4>
+                <p>Protein lowers hunger hormone (ghrelin), boosts fullness, and protects lean muscle while you lose fat—it never makes you bulky.</p>
+              </div>
+              <div class="subcard">
+                <h4>4. "Sleep doesn't affect weight loss"</h4>
+                <p>Sleeping &lt;6 hours spikes ghrelin, drops leptin, and drives intense sugar/junk cravings the next day.</p>
+              </div>
+              <div class="subcard">
+                <h4>5. "Eating fat makes you fat"</h4>
+                <p>Excess total calories cause fat gain. Moderate healthy fats (ghee, nuts, seeds, egg yolks) are essential for hormones and Vitamins A, D, E, K.</p>
+              </div>
+              <div class="subcard">
+                <h4>6. "Just cut calories (ignore gut health)"</h4>
+                <p>Ultra-processed junk and low fiber wreck gut bacteria, raising inflammation and constant hunger.</p>
+              </div>
+              <div class="subcard">
+                <h4>7. "Stress doesn't impact weight"</h4>
+                <p>Chronic stress keeps <strong>cortisol</strong> high, pushing visceral belly fat storage and emotional snacking.</p>
+              </div>
+              <div class="subcard">
+                <h4>8. "Low-fat / 'Diet' snacks help"</h4>
+                <p>Packaged "diet" or "low-fat" snacks are ultra-processed and loaded with hidden refined starches, sugars, or cheap oils.</p>
+              </div>
+              <div class="subcard">
+                <h4>9. "Cardio is better than strength"</h4>
+                <p>Cardio burns calories only while moving; strength training preserves muscle that burns energy 24/7 and absorbs blood sugar.</p>
+              </div>
+              <div class="subcard">
+                <h4>10. "Drink water only when thirsty"</h4>
+                <p>Water is needed to break down stored fat, prevent constipation, and stop you from confusing thirst with hunger.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card searchable-block" id="block-sleep-checklist" data-title="Daily Sleep, Hydration & Gut Health Checklist">
+            <div class="card-header">
+              <h2 class="card-title">Daily Sleep, Hydration &amp; Gut Health Checklist</h2>
+              <div style="display:flex;align-items:center;gap:8px;">
+                <span id="sleepScoreBadge" class="badge badge-teal">0 / 6 Done</span>
+                <button id="resetSleepBtn" class="btn btn-sm">Reset Today</button>
+              </div>
+            </div>
+            <div id="sleepChecklist" class="checklist"></div>
+          </div>
+        </section>
+
+        <!-- ==================================================================
+             SECTION 2: ACCURATE CALORIE, BMI & MACRO CALCULATOR (WITH HEIGHT!)
+             ================================================================== -->
+        <section id="sec-calculator" class="section-block">
+          <div class="section-header">
+            <span class="section-eyebrow">Section 2 • Precision Math</span>
+            <h1 class="section-title">Accurate Calorie, BMI &amp; Macro Calculator (With Height)</h1>
+            <p class="section-desc">Uses the exact <strong>Mifflin-St Jeor</strong> equation, <strong>Asian/Indian BMI thresholds</strong>, and <strong>Adjusted Reference Weight</strong> when BMI ≥ 30.</p>
+          </div>
+
+          <div class="card searchable-block" id="block-calculator" data-title="Accurate Calorie, BMI & Macro Calculator with Height">
+            <div class="form-grid" style="margin-bottom:16px;">
+              <div class="form-group">
+                <label for="calcSex">Sex</label>
+                <select id="calcSex" class="input-control">
+                  <option value="male">Male</option>
+                  <option value="female">Female</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="calcAge">Age (years)</label>
+                <input id="calcAge" type="number" class="input-control" value="28" min="14" max="90" />
+              </div>
+
+              <div class="form-group">
+                <label for="calcWeight">Weight (kg)</label>
+                <input id="calcWeight" type="number" class="input-control" value="78" min="30" max="220" step="0.5" />
+              </div>
+
+              <div class="form-group">
+                <label>
+                  <span>Height *</span>
+                  <span class="unit-toggle" role="group" aria-label="Height Unit">
+                    <button type="button" id="unitCmBtn" class="unit-btn active">cm</button>
+                    <button type="button" id="unitFtBtn" class="unit-btn">ft/in</button>
+                  </span>
+                </label>
+                <div id="heightCmWrap">
+                  <input id="calcHeightCm" type="number" class="input-control" value="173" min="120" max="225" step="0.5" placeholder="e.g. 173" />
+                </div>
+                <div id="heightFtWrap" class="ft-in-row" style="display:none;">
+                  <input id="calcHeightFt" type="number" class="input-control" value="5" min="4" max="7" placeholder="ft" />
+                  <input id="calcHeightIn" type="number" class="input-control" value="8" min="0" max="11.5" step="0.5" placeholder="in" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="calcActivity">Activity Level</label>
+                <select id="calcActivity" class="input-control">
+                  <option value="1.2">Sedentary — desk, no walk/workout (1.2)</option>
+                  <option value="1.375" selected>Lightly Active — 20–30m walk (1.375)</option>
+                  <option value="1.55">Moderately Active — walk + 3x workout (1.55)</option>
+                  <option value="1.725">Very Active (1.725)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Automatic BMI Safety Alert Box -->
+            <div id="bmiAlertBox" style="display:none;margin-bottom:14px;"></div>
+
+            <!-- Primary KPI Results -->
+            <div class="grid-4" style="margin-bottom:12px;">
+              <div class="kpi-tile">
+                <span class="kpi-label">Asian/Indian BMI</span>
+                <span id="outBmi" class="kpi-value">26.1</span>
+                <span id="outBmiBadge" style="margin-top:4px;"></span>
+              </div>
+
+              <div class="kpi-tile">
+                <span class="kpi-label">BMR / Maintenance TDEE</span>
+                <span id="outTdee" class="kpi-value">2,400 kcal</span>
+                <span id="outBmr" class="kpi-sub">BMR: 1,746 kcal (Mifflin-St Jeor)</span>
+              </div>
+
+              <div class="kpi-tile" style="border-color:var(--green-border);">
+                <span class="kpi-label">Safe Daily Fat-Loss Target</span>
+                <span id="outTarget" class="kpi-value">1,950 kcal</span>
+                <span id="outTargetRange" class="kpi-sub">Range: 1,900–2,000 kcal</span>
+              </div>
+
+              <div class="kpi-tile" style="border-color:var(--blue-border);">
+                <span class="kpi-label">Hydration &amp; Steps</span>
+                <span id="outWater" class="kpi-value">2.7 L / day</span>
+                <span id="outSteps" class="kpi-sub">Target: 7,500–9,000 steps</span>
+              </div>
+            </div>
+
+            <!-- Protein & Essential Fats Breakdown -->
+            <div class="grid-2">
+              <div class="subcard" style="border-color:var(--teal-border);">
+                <span class="badge badge-teal" style="margin-bottom:6px;">Daily Protein Target (0.8–1.2 g/kg)</span>
+                <h4 id="outProtein" style="font-size:1.15rem;">62 – 94 g / day</h4>
+                <p id="outProteinNote">Calculated on actual body weight. Protects muscle &amp; controls hunger.</p>
+              </div>
+
+              <div class="subcard" style="border-color:var(--amber-border);">
+                <span class="badge badge-amber" style="margin-bottom:6px;">Essential Fats Floor (0.6–0.8 g/kg)</span>
+                <h4 id="outFats" style="font-size:1.15rem;">47 – 62 g / day</h4>
+                <p id="outFatsBreakdown">Split: <strong>15–20g Measured Cooking Fat</strong> (3–4 tsp oil/ghee) + <strong>27–42g Whole-Food Fats</strong> (curd, paneer, whole eggs, ground alsi, walnuts).</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================================================================
+             SECTION 3: INDIAN KITCHEN, RICE-VS-ROTI & ESSENTIAL FATS
+             ================================================================== -->
+        <section id="sec-kitchen" class="section-block">
+          <div class="section-header">
+            <span class="section-eyebrow">Section 3 • Indian Nutrition</span>
+            <h1 class="section-title">Indian Kitchen, Rice-vs-Roti &amp; Essential Fats</h1>
+            <p class="section-desc">Keep your normal <em>ghar ka khana</em>—just fix the carb ratio, protect essential fats, and hit daily protein.</p>
+          </div>
+
+          <!-- ~30% Rice-to-Dry-Phulka Swap -->
+          <div class="card searchable-block" id="block-rice-roti" data-title="The ~30% Rice-to-Dry-Phulka Swap">
+            <div class="card-header">
+              <h2 class="card-title">The ~30% Rice-to-Dry-Phulka Swap</h2>
+              <span class="badge badge-green">~25–30% Calorie Drop + 8x Fiber</span>
+            </div>
+            <div class="grid-2">
+              <div class="subcard">
+                <span class="badge badge-amber" style="margin-bottom:6px;">Typical Home Serving</span>
+                <h4>1 Full Katori Cooked White Rice (~150g cooked / 50g raw)</h4>
+                <p><strong>~185–195 kcal</strong> • ~3.5g protein • <strong>~0.5g fiber</strong></p>
+                <p style="margin-top:6px;">Easy to over-serve 2–3 bowls; digests fast and causes sharper post-lunch blood sugar dips.</p>
+              </div>
+              <div class="subcard" style="border-color:var(--green-border);">
+                <span class="badge badge-green" style="margin-bottom:6px;">Higher Satiety Swap</span>
+                <h4>1.5 to 2 Thin Dry Phulkas (~40g raw atta)</h4>
+                <p><strong>~135–140 kcal</strong> • ~4.5g protein • <strong>~4.5g fiber</strong></p>
+                <p style="margin-top:6px;">Cuts ~50–55 kcal per meal with nearly 8x more fiber. <strong>Warning:</strong> Never soak rotis in extra ghee (adds +100 kcal silently).</p>
+              </div>
+            </div>
+            <div class="callout">
+              <strong>Golden Plate Rule:</strong> Pick <strong>ONE</strong> per meal — either Rice <strong>OR</strong> Roti, never stack both on the same plate.
+            </div>
+          </div>
+
+          <!-- Essential Fats Floor -->
+          <div class="card searchable-block" id="block-essential-fats" data-title="Essential Fats Floor (0.6-0.8 g/kg)">
+            <div class="card-header">
+              <h2 class="card-title">Essential Fats Floor (0.6–0.8 g/kg) — Never Starve Dietary Fat</h2>
+              <span class="badge badge-amber">Hormones &amp; Vitamins A, D, E, K</span>
+            </div>
+            <p style="font-size:0.88rem;color:var(--text-secondary);margin-bottom:12px;">
+              Cutting fat too low harms hormone production (especially estrogen &amp; progesterone) and blocks absorption of fat-soluble Vitamins A, D, E, and K. Hit <strong>40–55g+ total fat/day</strong> cleanly:
+            </p>
+            <div class="grid-2">
+              <div class="subcard">
+                <h4>1. Measured Cooking Fat (~15–20g / 3–4 tsp/day)</h4>
+                <p>Measure <strong>kachi ghani mustard oil, groundnut oil, or pure ghee</strong> with a spoon instead of blind pouring from a bottle (where 4 tbsp vanishes as ~500 hidden kcal).</p>
+              </div>
+              <div class="subcard">
+                <h4>2. Whole-Food Essential Fats (~25–35g/day)</h4>
+                <p>Get Omega-3s and micronutrients from <strong>1 tbsp roasted ground alsi (flaxseeds)</strong>, <strong>4–5 walnuts</strong>, homemade <strong>curd (dahi)</strong>, <strong>paneer</strong>, or <strong>1–2 whole eggs</strong>.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3 Zero-Friction Ghar Ka Khana Swaps -->
+          <div class="card searchable-block" id="block-swaps" data-title="3 Zero-Friction Ghar Ka Khana Swaps">
+            <div class="card-header">
+              <h2 class="card-title">3 Zero-Friction <em>Ghar Ka Khana</em> Swaps</h2>
+              <span class="badge badge-teal">Zero Arguing With Family</span>
+            </div>
+            <div class="grid-3">
+              <div class="subcard">
+                <h4>1. Agree Home Food Is Healthy</h4>
+                <p>Don't change the family menu—just fix the plate ratio from 80% carbs/oil to <strong>50% sabzi/salad, 25% protein, 25% carbs</strong>.</p>
+              </div>
+              <div class="subcard">
+                <h4>2. Eat Dal / Dahi / Sabzi First</h4>
+                <p>Finish half your dal, curd, paneer, soya, or eggs <em>before</em> taking your first bite of roti/rice so you naturally feel full sooner.</p>
+              </div>
+              <div class="subcard">
+                <h4>3. Cut Liquid Sugar &amp; Biscuits</h4>
+                <p>Keep your morning chai—just halve the sugar (or use stevia) and drop Marie biscuits, namkeen, and packaged juices.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Indian Household Nutrition Reference Table -->
+          <div class="card searchable-block" id="block-food-table" data-title="Practical Indian Household Nutrition Reference Table">
+            <div class="card-header">
+              <h2 class="card-title">Practical Indian Household Nutrition Reference Table</h2>
+              <span class="badge badge-blue">Approximate Kitchen Values</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Indian Household Food</th>
+                    <th>Calories</th>
+                    <th>Protein</th>
+                    <th>Fats &amp; Practical Coaching Notes</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Soya Chunks (50g dry)</strong></td><td>~170 kcal</td><td><strong>~26.0 g</strong></td><td>~0.5g fat • Highest protein-per-rupee vegetarian staple</td></tr>
+                  <tr><td><strong>Full-Fat Paneer (100g)</strong></td><td>~265–290 kcal</td><td><strong>~18.0 g</strong></td><td>~20g fat • Great protein + calcium; watch portion size</td></tr>
+                  <tr><td><strong>Whole Egg (1 large)</strong></td><td>~70–75 kcal</td><td><strong>~6.0 g</strong></td><td>~5g fat • Yolk carries Vitamins A, D, E &amp; choline</td></tr>
+                  <tr><td><strong>Egg White (1 large)</strong></td><td>~17 kcal</td><td><strong>~3.6 g</strong></td><td>0g fat • Easy way to add pure protein without extra calories</td></tr>
+                  <tr><td><strong>Arhar / Moong Dal (30g raw / 1 katori)</strong></td><td>~105–115 kcal</td><td><strong>~7.0 g</strong></td><td>~0.5g fat • Add fresh <em>nimbu</em> for 3–4x iron absorption</td></tr>
+                  <tr><td><strong>Homemade Curd / Dahi (100g)</strong></td><td>~60 kcal</td><td><strong>~3.5 g</strong></td><td>~3.5g fat • Daily probiotic for gut health + calcium</td></tr>
+                  <tr><td><strong>Roasted Chana (30g)</strong></td><td>~110 kcal</td><td><strong>~6.0 g</strong></td><td>~1.5g fat • Best budget evening snack swap for biscuits</td></tr>
+                  <tr><td><strong>Dry Phulka (1 thin, 20–25g atta)</strong></td><td>~70–85 kcal</td><td><strong>~2.5 g</strong></td><td>~0.3g fat • High fiber; keep dry or lightly brushed</td></tr>
+                  <tr><td><strong>Cooked White Rice (150g / 1 full katori)</strong></td><td>~185–195 kcal</td><td><strong>~3.5 g</strong></td><td>~0.4g fat • Low fiber (~0.5g); don't combine with rotis</td></tr>
+                  <tr><td><strong>Cooking Oil / Ghee (1 tsp / 5ml)</strong></td><td>~45 kcal</td><td>0.0 g</td><td>5g fat • 1 tbsp = ~135 kcal; always measure with a spoon</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================================================================
+             SECTION 4: MALE VS. FEMALE PROTOCOLS
+             ================================================================== -->
+        <section id="sec-gender" class="section-block">
+          <div class="section-header">
+            <span class="section-eyebrow">Section 4 • Gender-Specific Coaching</span>
+            <h1 class="section-title">Male vs. Female Fat-Loss Protocols</h1>
+            <p class="section-desc">Same physics, different calorie margins, micronutrients, and scale-tracking psychology.</p>
+          </div>
+
+          <div class="card searchable-block" id="block-gender-table" data-title="Male vs Female Side-by-Side Comparison">
+            <div class="table-wrap" style="margin-bottom:14px;">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Factor</th>
+                    <th>Male Clients</th>
+                    <th>Female Clients</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Maintenance Calories</strong></td><td>~2,000–2,500 kcal</td><td>~1,500–1,900 kcal (smaller average frame)</td></tr>
+                  <tr><td><strong>Safe Daily Deficit</strong></td><td><strong>400–500 kcal</strong> (floor ~1,500 kcal)</td><td><strong>300–400 kcal</strong> (floor ~1,200 kcal; harsh cuts crash hormones)</td></tr>
+                  <tr><td><strong>Protein Target</strong></td><td>0.8–1.2 g/kg</td><td>0.8–1.2 g/kg (same per-kg rule)</td></tr>
+                  <tr><td><strong>Healthy Body Fat %</strong></td><td><strong>14–18%</strong></td><td><strong>22–26%</strong> (essential reproductive fat is ~10–12%)</td></tr>
+                  <tr><td><strong>Fat Storage Pattern</strong></td><td>Mostly belly/visceral fat (drops visibly faster early)</td><td>Hips, thighs, lower belly (post-menopause shifts toward belly)</td></tr>
+                  <tr><td><strong>Key Micronutrients</strong></td><td>Vitamin D, Zinc, Magnesium</td><td><strong>2x Iron</strong> (+ Vitamin C pairing) + <strong>Calcium &amp; Vitamin D</strong></td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="grid-2">
+              <div class="subcard">
+                <h4>1. Stop Matching Husband/Brother's Roti Count</h4>
+                <p>A 55 kg woman burns 400–600 fewer kcal/day than a 75 kg man. Trim her roti/rice slightly while keeping her dal, curd, paneer, soya, and essential fats equal.</p>
+              </div>
+              <div class="subcard">
+                <h4>2. Judge Scale Month-to-Month</h4>
+                <p>Hormonal shifts hold <strong>1–2 kg of water</strong> before/during periods. Compare Week 1 of this month to Week 1 of next month instead of panicking weekly.</p>
+              </div>
+              <div class="subcard">
+                <h4>3. Protect Iron Absorption</h4>
+                <p>Pair palak/chana/rajma/dal with <em>nimbu</em> or <em>amla</em> (Vitamin C) and keep <strong>tea/coffee at least 1 hour away</strong> from meals.</p>
+              </div>
+              <div class="subcard">
+                <h4>4. Strength Training ≠ Bulky (+ PCOS/Thyroid)</h4>
+                <p>Women have 10–15x less testosterone than men—home strength builds bone density and tone, never bulk. With PCOS/thyroid, fat loss still works; daily burn is just ~100–200 kcal lower, so protein, fiber, and doctor-monitored meds matter most.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================================================================
+             SECTION 5: EXERCISE & WORKOUTS (TOP 4 BUTTONS + INLINE SENIORS HUB)
+             ================================================================== -->
+        <section id="sec-exercise" class="section-block">
+          <div class="section-header">
+            <span class="section-eyebrow">Section 5 • Complete Movement &amp; Safety Hub</span>
+            <h1 class="section-title">Exercise, Morning Walk, 4 Demographic Workouts &amp; Seniors 50+ Hub</h1>
+            <p class="section-desc">Everything movement-related lives right here—morning walking, myth-busting, 4 clean demographic workout tabs with YouTube demos, and the Seniors &amp; 50+ Safety Hub.</p>
+          </div>
+
+          <!-- 5.1 Morning Walking 4-Week Progression -->
+          <div class="card searchable-block" id="block-walking" data-title="Morning Walking 4-Week Progression & 4 Rules">
+            <div class="card-header">
+              <h2 class="card-title">1. Morning Walking 4-Week Progression</h2>
+              <span class="badge badge-blue">Flat Ground • Cushioned Shoes</span>
+            </div>
+            <div class="table-wrap" style="margin-bottom:12px;">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Week</th>
+                    <th>Daily Duration</th>
+                    <th>Pace &amp; Focus</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Week 1</strong></td><td><strong>15–20 mins</strong></td><td>Habit first: comfortable easy pace with zero heel or knee pain.</td></tr>
+                  <tr><td><strong>Week 2</strong></td><td><strong>25 mins</strong></td><td><strong>"Talk Test" brisk pace:</strong> can speak full sentences, can't comfortably sing.</td></tr>
+                  <tr><td><strong>Week 3</strong></td><td><strong>30 mins</strong></td><td>Steady brisk rhythm (~3,000–3,500 steps) within 1 hour of waking.</td></tr>
+                  <tr><td><strong>Week 4+</strong></td><td><strong>30–45 mins</strong></td><td>Maintain 30–45 mins morning walk, or keep 30 mins + add a 10-min post-dinner walk.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="grid-4">
+              <div class="subcard">
+                <h4>👟 Cushioned Shoes</h4>
+                <p>Never walk in flat <em>chappals</em>. Basic ₹800–₹1,200 cushioned shoes protect heels &amp; knees.</p>
+              </div>
+              <div class="subcard">
+                <h4>💧 Water First</h4>
+                <p>1 glass plain water first. If dizzy or on BP/sugar meds, eat 4–5 soaked almonds or ½ banana first.</p>
+              </div>
+              <div class="subcard">
+                <h4>☀️ Sun Before 9 AM</h4>
+                <p>10–15 mins early sunlight sets your circadian clock for deeper sleep at night.</p>
+              </div>
+              <div class="subcard">
+                <h4>🛣️ Flat Ground</h4>
+                <p>Flat roads/parks beat stairs or steep slopes for beginners and heavier joints.</p>
+              </div>
+            </div>
+            <div class="callout callout-amber">
+              <strong>Honest Calorie Note:</strong> A 30-minute morning walk burns ~120–160 kcal (about 1 roti with ghee). Use walks for blood sugar, energy, and sleep—let kitchen portions drive fat loss.
+            </div>
+          </div>
+
+          <!-- 5.2 Spot Reduction Myth Card -->
+          <div class="card searchable-block" id="block-spot-reduction" data-title="Spot Reduction Myth: The Central Fuel Tank Analogy">
+            <div class="card-header">
+              <h2 class="card-title">2. Spot Reduction Myth ("Central Fuel Tank" Analogy)</h2>
+              <span class="badge badge-purple">Why 100 Crunches Won't Burn Belly Fat</span>
+            </div>
+            <p style="font-size:0.89rem;color:var(--text-secondary);">
+              Muscles do <strong>not</strong> have direct straws poking into nearby fat. When you need energy, hormones release fatty acids into your <strong>general bloodstream</strong> (one shared central fuel tank), and genetics/blood flow decide where fat leaves first (face/chest first; lower belly/hips last). <strong>Crunches build the ab muscles underneath, while your calorie deficit and daily steps empty the fat tank on top.</strong>
+            </p>
+          </div>
+
+          <!-- 5.3 Demographic Workouts (Original Top 4 Buttons Only — Shows 1 Group at a Time!) -->
+          <div class="card searchable-block" id="block-demo-workouts" data-title="4-Demographic Home Workouts with YouTube Demos & Cautions" style="scroll-margin-top:84px;">
+            <div class="card-header">
+              <h2 class="card-title">3. 4-Demographic Home Workouts (2–3x/Week • 3 Rounds • Stop 2 Reps Before Failure)</h2>
+              <span class="badge badge-teal">Vetted YouTube Demos</span>
+            </div>
+
+            <div class="demo-filter-bar" role="tablist" aria-label="Select Workout Group by Age and Gender">
+              <button type="button" class="demo-filter-btn active" data-demo-filter="young-men">Young Men (18–45)</button>
+              <button type="button" class="demo-filter-btn" data-demo-filter="older-men">Older Men (45+ / Seniors)</button>
+              <button type="button" class="demo-filter-btn" data-demo-filter="young-women">Young Women (18–45)</button>
+              <button type="button" class="demo-filter-btn" data-demo-filter="older-women">Older Women (45+ / Seniors)</button>
+            </div>
+
+            <div id="demographicWorkoutsContainer"></div>
+          </div>
+
+          <!-- 5.4 INLINE SENIORS & 50+ EXERCISE SAFETY HUB -->
+          <div class="seniors-inline-hub searchable-block" id="block-seniors-hub" data-title="Seniors & 50+ Exercise Safety Hub">
+            <div class="card-header">
+              <div>
+                <span class="badge badge-amber" style="margin-bottom:5px;">Inline Safety Hub • Section 5</span>
+                <h2 class="card-title" style="font-size:1.22rem;">4. Seniors &amp; 50+ Exercise Safety Hub</h2>
+              </div>
+              <span class="badge badge-red">Osteoporosis, High BP &amp; Joint Protection</span>
+            </div>
+
+            <!-- Quick YouTube Video Demo Button Grid -->
+            <div style="margin-bottom:16px;">
+              <h3 style="font-size:0.88rem;font-weight:800;margin-bottom:8px;color:var(--text-primary);">Quick Senior-Safe YouTube Form Demos</h3>
+              <div class="grid-3">
+                <a href="https://www.youtube.com/watch?v=OViE2ghEop0" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ Supported Chair Squats</a>
+                <a href="https://www.youtube.com/watch?v=YWw-3rGaoT0" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ Wall Push-Ups</a>
+                <a href="https://www.youtube.com/watch?v=Yf1_zh6KCD8" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ Seated Shoulder Squeezes</a>
+                <a href="https://www.youtube.com/watch?v=MW2WG5l-fYE" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ Chair-Supported Heel Raises</a>
+                <a href="https://www.youtube.com/watch?v=R6n608M3czU" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ Lying Glute Bridges</a>
+                <a href="https://www.youtube.com/watch?v=_1j_HWknGLg" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ Modified Bird Dog</a>
+              </div>
+            </div>
+
+            <!-- Red NEVER DO Warning Card -->
+            <div class="never-do-card">
+              <div class="never-do-title">⛔ NEVER DO for Seniors / Osteoporosis / High BP</div>
+              <ul class="never-do-list">
+                <li><strong>No Crunches, Sit-Ups, or Loaded Forward Spine Bending:</strong> Compresses weakened vertebrae and creates spinal fracture risk in osteoporosis.</li>
+                <li><strong>No Jumping, Burpees, or High-Impact HIIT:</strong> Excessive shock to osteoporotic hips, spine, and arthritic knees.</li>
+                <li><strong>No Holding Breath (Valsalva Maneuver):</strong> Holding breath while pushing spikes blood pressure dangerously—always exhale smoothly on effort.</li>
+                <li><strong>No Quick Floor-to-Standing Transitions:</strong> Causes orthostatic dizziness and falls; rise slowly near a sturdy chair or wall.</li>
+              </ul>
+            </div>
+
+            <!-- BMI 30-32 Month-1 Knee Protection Protocol -->
+            <div class="subcard" style="border-color:var(--amber-border);margin-bottom:16px;">
+              <span class="badge badge-amber" style="margin-bottom:6px;">BMI 30–32 Month-1 Knee Protection Protocol</span>
+              <h4>Protect Knees Before Dropping the First 5–6 kg</h4>
+              <p>Skip squats and lunges completely during Month 1 if BMI is 30–32+. Stick to <strong>flat-ground walks</strong>, <strong>wall push-ups</strong>, <strong>lying glute bridges</strong> (on firm bed/mat), and <strong>seated shoulder blade squeezes</strong> until the first 5–6 kg comes off.</p>
+            </div>
+
+            <!-- Interactive Senior Pre-Workout Safety Checklist -->
+            <div>
+              <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+                <h3 style="font-size:0.9rem;font-weight:800;">Interactive Senior Pre-Workout Safety Checklist</h3>
+                <div style="display:flex;align-items:center;gap:8px;">
+                  <span id="seniorCheckBadge" class="badge badge-teal">0 / 5 Checked</span>
+                  <button id="resetSeniorCheckBtn" class="btn btn-sm">Reset</button>
+                </div>
+              </div>
+              <div id="seniorSafetyChecklist" class="checklist"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================================================================
+             SECTION 6: MEDICAL SAFETY & BMI 30-32 TRIAGE
+             ================================================================== -->
+        <section id="sec-medical" class="section-block">
+          <div class="section-header">
+            <span class="section-eyebrow">Section 6 • Scope of Practice</span>
+            <h1 class="section-title">Medical Safety &amp; BMI 30–32 Triage</h1>
+            <p class="section-desc">Clear traffic-light boundaries so you help everyday clients safely without ever stepping into a doctor's lane.</p>
+          </div>
+
+          <div class="grid-3 searchable-block" id="block-triage" data-title="Green, Amber & Red Light Medical Triage">
+            <div class="card" style="border-top:4px solid #16a34a;margin-bottom:0;">
+              <span class="badge badge-green" style="margin-bottom:8px;">🟢 Green Light (Coach Lane)</span>
+              <h3 class="card-title" style="margin-bottom:8px;">BMI 23 – 29.9 (Healthy)</h3>
+              <ul class="clean-list">
+                <li>Mild-to-moderate extra fat, tight clothes, low energy.</li>
+                <li>Normal or slightly borderline blood reports.</li>
+                <li>No regular diabetes/BP medications and no chest/joint red flags.</li>
+              </ul>
+            </div>
+
+            <div class="card" style="border-top:4px solid #d97706;margin-bottom:0;">
+              <span class="badge badge-amber" style="margin-bottom:8px;">🟡 Amber Light (BMI 30–32 Tweaks)</span>
+              <h3 class="card-title" style="margin-bottom:8px;">BMI 30 – 34.9 (Modified)</h3>
+              <ul class="clean-list">
+                <li><strong>Month-1 Knee Protection:</strong> Skip squats/lunges; do flat walks, wall push-ups, lying bridges.</li>
+                <li><strong>Mild Deficit Only:</strong> Never crash diet.</li>
+                <li><strong>Ask About Meds:</strong> If on diabetes/BP meds, inform their doctor so doses can be adjusted as weight drops.</li>
+              </ul>
+            </div>
+
+            <div class="card" style="border-top:4px solid #dc2626;margin-bottom:0;">
+              <span class="badge badge-red" style="margin-bottom:8px;">🔴 Red Light (Doctor First)</span>
+              <h3 class="card-title" style="margin-bottom:8px;">BMI 35+ or Symptoms</h3>
+              <ul class="clean-list">
+                <li><strong>BMI 35+</strong> or uncontrolled diabetes/BP/severe fatty liver/sleep apnea.</li>
+                <li><strong>Red-Flag Symptoms:</strong> Chest pain, breathlessness on flat walking, dizziness, or severe joint pain.</li>
+                <li>Requires medical clearance before starting.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================================================================
+             SECTION 7: BUDGET TOOLS (₹0 TO ₹1,200)
+             ================================================================== -->
+        <section id="sec-tools" class="section-block">
+          <div class="section-header">
+            <span class="section-eyebrow">Section 7 • Zero Overpaying</span>
+            <h1 class="section-title">Budget Tracking Tools (₹0 to ₹1,200)</h1>
+            <p class="section-desc">3-tier options so no client ever wastes money on rebranded hardware or fake "smart body-fat" scales.</p>
+          </div>
+
+          <div class="grid-3 searchable-block" id="block-budget-tools" data-title="3-Tier Budget Tracking Tools (₹0 to ₹1,200)">
+            <div class="card" style="margin-bottom:0;">
+              <span class="badge badge-green" style="margin-bottom:8px;">Tier 1 • ₹0–₹20</span>
+              <h3 class="card-title" style="margin-bottom:6px;">Zero-Budget Starter</h3>
+              <p style="font-size:0.86rem;color:var(--text-secondary);">Just a <strong>₹20 tailor's inch tape</strong> (measure waist at navel every 2 weeks) + how jeans/shirts fit. Zero excuses to delay starting.</p>
+            </div>
+
+            <div class="card" style="margin-bottom:0;">
+              <span class="badge badge-teal" style="margin-bottom:8px;">Tier 2 • ₹250–₹400</span>
+              <h3 class="card-title" style="margin-bottom:6px;">Best Value (White-Label OEM)</h3>
+              <ul class="clean-list">
+                <li><strong>SF-400 Kitchen Scale (~₹250):</strong> Weigh atta, dal, rice &amp; oil for 2 weeks to calibrate your eyes for life.</li>
+                <li><strong>Basic 6mm Tempered Glass Body Scale (~₹360):</strong> Same sensors as ₹900 branded boxes. Keep on <strong>one flat hard tile</strong>, tap to 0.0, and run the <strong>1 kg salt packet Day-1 accuracy test</strong> within Flipkart's 7-day return window.</li>
+              </ul>
+            </div>
+
+            <div class="card" style="margin-bottom:0;">
+              <span class="badge badge-blue" style="margin-bottom:8px;">Tier 3 • ₹700–₹1,200</span>
+              <h3 class="card-title" style="margin-bottom:6px;">Wider Platform / Warranty</h3>
+              <p style="font-size:0.86rem;color:var(--text-secondary);">Only recommend branded scales (Lifelong, Healthgenie, Dr Trust, Omron) if a client specifically wants a 1–3 year warranty, weighs <strong>100+ kg</strong>, or has <strong>size 10+ feet</strong>.</p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <!-- ========================================================================
+       PURE VANILLA JAVASCRIPT (ZERO EXTERNAL DEPENDENCIES, ZERO STORAGE)
+       ======================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* ----------------------------------------------------------------------
+         1. HELPERS (PURE IN-MEMORY — NO LOCALSTORAGE / COOKIES)
+         ---------------------------------------------------------------------- */
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function showToast(msg) {
+        const container = document.getElementById('toastContainer');
+        if (!container) return;
+        const el = document.createElement('div');
+        el.className = 'toast';
+        el.textContent = msg;
+        container.appendChild(el);
+        setTimeout(() => {
+          el.style.opacity = '0';
+          el.style.transition = 'opacity 0.25s ease';
+          setTimeout(() => el.remove(), 260);
+        }, 2200);
+      }
+
+      /* ----------------------------------------------------------------------
+         2. THEME TOGGLE (IN-MEMORY ONLY)
+         ---------------------------------------------------------------------- */
+      const themeIcon = document.getElementById('themeIcon');
+      const themeLabel = document.getElementById('themeLabel');
+
+      function applyTheme(theme) {
+        document.documentElement.setAttribute('data-theme', theme);
+        const dark = theme === 'dark';
+        themeIcon.textContent = dark ? '☀️' : '🌙';
+        themeLabel.textContent = dark ? 'Light Mode' : 'Dark Mode';
+      }
+
+      applyTheme('dark');
+
+      document.getElementById('themeToggleBtn').addEventListener('click', () => {
+        applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+      });
+
+      /* ----------------------------------------------------------------------
+         3. MOBILE SIDEBAR DRAWER & SCROLL-SYNCED NAVIGATION
+         ---------------------------------------------------------------------- */
+      const leftSidebar = document.getElementById('leftSidebar');
+      const backdrop = document.getElementById('sidebarBackdrop');
+      const navLinks = Array.from(document.querySelectorAll('[data-nav-link]'));
+      const sections = Array.from(document.querySelectorAll('.section-block'));
+      let isClickScrolling = false;
+      let clickScrollTimer = null;
+
+      function closeSidebar() {
+        leftSidebar.classList.remove('open');
+        backdrop.classList.remove('open');
+      }
+
+      document.getElementById('openSidebarBtn').addEventListener('click', () => {
+        leftSidebar.classList.add('open');
+        backdrop.classList.add('open');
+      });
+      document.getElementById('closeSidebarBtn').addEventListener('click', closeSidebar);
+      backdrop.addEventListener('click', closeSidebar);
+
+      function setActiveSectionNav(secId) {
+        navLinks.forEach(link => {
+          const isMatch = link.dataset.secId === secId;
+          link.classList.toggle('active', isMatch);
+          if (isMatch) {
+            link.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+          }
+        });
+      }
+
+      function updateScrollSpy() {
+        if (isClickScrolling) return;
+        const scrollPos = window.scrollY + 130;
+        const docHeight = document.documentElement.scrollHeight;
+        const winHeight = window.innerHeight;
+
+        if (window.scrollY + winHeight >= docHeight - 40 && sections.length) {
+          setActiveSectionNav(sections[sections.length - 1].id);
+          return;
+        }
+
+        let currentId = sections[0] ? sections[0].id : '';
+        for (let i = 0; i < sections.length; i++) {
+          if (sections[i].offsetTop <= scrollPos) {
+            currentId = sections[i].id;
+          } else {
+            break;
+          }
+        }
+        if (currentId) setActiveSectionNav(currentId);
+      }
+
+      let scrollTicking = false;
+      window.addEventListener('scroll', () => {
+        if (!scrollTicking) {
+          window.requestAnimationFrame(() => {
+            updateScrollSpy();
+            scrollTicking = false;
+          });
+          scrollTicking = true;
+        }
+      }, { passive: true });
+
+      navLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+          const secId = link.dataset.secId;
+          const target = document.getElementById(secId);
+          if (target) {
+            e.preventDefault();
+            isClickScrolling = true;
+            setActiveSectionNav(secId);
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            closeSidebar();
+            clearTimeout(clickScrollTimer);
+            clickScrollTimer = setTimeout(() => {
+              isClickScrolling = false;
+              updateScrollSpy();
+            }, 650);
+          }
+        });
+      });
+
+      /* ----------------------------------------------------------------------
+         4. SECTION 1: DAILY SLEEP, HYDRATION & GUT CHECKLIST (IN-MEMORY)
+         ---------------------------------------------------------------------- */
+      const SLEEP_ITEMS = [
+        { id: 's1', text: 'Slept 7–8 hours on a consistent bedtime & wake-up schedule' },
+        { id: 's2', text: 'Got 10–15 minutes of morning sunlight before 9:00 AM' },
+        { id: 's3', text: 'Finished dinner at least 2.5–3 hours before lying down' },
+        { id: 's4', text: 'Cut chai/coffee at least 8–10 hours before bedtime' },
+        { id: 's5', text: 'Hit daily water goal (~35 ml/kg) + 1 glass water before meals' },
+        { id: 's6', text: 'Ate daily gut-friendly fiber (sabzi/salad) + homemade curd (dahi)' }
+      ];
+
+      let sleepState = {};
+      const sleepChecklistEl = document.getElementById('sleepChecklist');
+      const sleepScoreBadge = document.getElementById('sleepScoreBadge');
+
+      function renderSleepChecklist() {
+        let done = 0;
+        sleepChecklistEl.innerHTML = SLEEP_ITEMS.map(item => {
+          const checked = Boolean(sleepState[item.id]);
+          if (checked) done++;
+          return `
+            <label class="check-row ${checked ? 'checked' : ''}">
+              <input type="checkbox" data-sleep-id="${item.id}" ${checked ? 'checked' : ''} />
+              <span>${escapeHtml(item.text)}</span>
+            </label>
+          `;
+        }).join('');
+        sleepScoreBadge.textContent = `${done} / ${SLEEP_ITEMS.length} Done`;
+        sleepScoreBadge.className = done === SLEEP_ITEMS.length ? 'badge badge-green' : 'badge badge-teal';
+      }
+
+      sleepChecklistEl.addEventListener('change', (e) => {
+        const id = e.target.dataset.sleepId;
+        if (!id) return;
+        sleepState[id] = e.target.checked;
+        renderSleepChecklist();
+      });
+
+      document.getElementById('resetSleepBtn').addEventListener('click', () => {
+        sleepState = {};
+        renderSleepChecklist();
+        showToast('Sleep & gut checklist reset.');
+      });
+      renderSleepChecklist();
+
+      /* ----------------------------------------------------------------------
+         5. SECTION 2: ACCURATE CALORIE, BMI & MACRO CALCULATOR (WITH HEIGHT!)
+         ---------------------------------------------------------------------- */
+      const calcSex = document.getElementById('calcSex');
+      const calcAge = document.getElementById('calcAge');
+      const calcWeight = document.getElementById('calcWeight');
+      const calcHeightCm = document.getElementById('calcHeightCm');
+      const calcHeightFt = document.getElementById('calcHeightFt');
+      const calcHeightIn = document.getElementById('calcHeightIn');
+      const calcActivity = document.getElementById('calcActivity');
+      const unitCmBtn = document.getElementById('unitCmBtn');
+      const unitFtBtn = document.getElementById('unitFtBtn');
+      const heightCmWrap = document.getElementById('heightCmWrap');
+      const heightFtWrap = document.getElementById('heightFtWrap');
+
+      let heightUnit = 'cm';
+
+      function syncFtFromCm() {
+        const cm = parseFloat(calcHeightCm.value) || 170;
+        const totalIn = cm / 2.54;
+        const ft = Math.floor(totalIn / 12);
+        const inches = Math.round((totalIn - ft * 12) * 2) / 2;
+        calcHeightFt.value = ft;
+        calcHeightIn.value = inches;
+      }
+
+      function syncCmFromFt() {
+        const ft = parseFloat(calcHeightFt.value) || 5;
+        const inches = parseFloat(calcHeightIn.value) || 0;
+        const cm = Math.round(((ft * 12 + inches) * 2.54) * 10) / 10;
+        calcHeightCm.value = cm;
+      }
+
+      unitCmBtn.addEventListener('click', () => {
+        heightUnit = 'cm';
+        unitCmBtn.classList.add('active');
+        unitFtBtn.classList.remove('active');
+        heightCmWrap.style.display = 'block';
+        heightFtWrap.style.display = 'none';
+        syncCmFromFt();
+        updateCalculator();
+      });
+
+      unitFtBtn.addEventListener('click', () => {
+        heightUnit = 'ft';
+        unitFtBtn.classList.add('active');
+        unitCmBtn.classList.remove('active');
+        heightCmWrap.style.display = 'none';
+        heightFtWrap.style.display = 'grid';
+        syncFtFromCm();
+        updateCalculator();
+      });
+
+      function updateCalculator() {
+        if (heightUnit === 'ft') {
+          syncCmFromFt();
+        } else {
+          syncFtFromCm();
+        }
+
+        const sex = calcSex.value;
+        const age = Math.max(14, Math.min(95, parseFloat(calcAge.value) || 28));
+        const wt = Math.max(30, Math.min(220, parseFloat(calcWeight.value) || 75));
+        const cm = Math.max(120, Math.min(225, parseFloat(calcHeightCm.value) || 173));
+        const act = parseFloat(calcActivity.value) || 1.375;
+
+        const m = cm / 100;
+        const bmi = wt / (m * m);
+        let bmiLabel = 'Normal (<23)';
+        let bmiBadgeClass = 'badge-green';
+
+        if (bmi >= 35) {
+          bmiLabel = 'Severe Obesity (35+)';
+          bmiBadgeClass = 'badge-red';
+        } else if (bmi >= 30) {
+          bmiLabel = 'High BMI (30–34.9)';
+          bmiBadgeClass = 'badge-amber';
+        } else if (bmi >= 25) {
+          bmiLabel = 'Obese I (25–29.9)';
+          bmiBadgeClass = 'badge-amber';
+        } else if (bmi >= 23) {
+          bmiLabel = 'Overweight (23–24.9)';
+          bmiBadgeClass = 'badge-blue';
+        }
+
+        document.getElementById('outBmi').textContent = bmi.toFixed(1);
+        document.getElementById('outBmiBadge').innerHTML = `<span class="badge ${bmiBadgeClass}">${bmiLabel}</span>`;
+
+        const alertBox = document.getElementById('bmiAlertBox');
+        if (bmi >= 35) {
+          alertBox.style.display = 'block';
+          alertBox.className = 'callout callout-red';
+          alertBox.innerHTML = '<strong>🔴 Doctor First Alert (BMI ≥ 35):</strong> Medical supervision and baseline blood work (HbA1c, lipid profile, BP, thyroid) are strongly advised before starting a calorie deficit or exercise plan.';
+        } else if (bmi >= 30) {
+          alertBox.style.display = 'block';
+          alertBox.className = 'callout callout-amber';
+          alertBox.innerHTML = '<strong>🟡 Month-1 Knee Protection Alert (BMI 30–34.9):</strong> Skip squats and lunges initially to protect knees. Stick to flat-ground walks, wall push-ups, lying glute bridges &amp; W-lifts until the first 5–6 kg drops. Also check if taking BP or blood sugar medications.';
+        } else {
+          alertBox.style.display = 'none';
+        }
+
+        const bmr = Math.round(10 * wt + 6.25 * cm - 5 * age + (sex === 'male' ? 5 : -161));
+        const tdee = Math.round(bmr * act);
+
+        const floor = sex === 'male' ? 1500 : 1200;
+        const targetMid = Math.max(floor, tdee - (sex === 'male' ? 450 : 350));
+        const targetLow = Math.max(floor, tdee - (sex === 'male' ? 500 : 400));
+        const targetHigh = Math.max(floor, tdee - (sex === 'male' ? 400 : 300));
+
+        document.getElementById('outTdee').textContent = `${tdee.toLocaleString('en-IN')} kcal`;
+        document.getElementById('outBmr').textContent = `BMR: ${bmr.toLocaleString('en-IN')} kcal (Mifflin-St Jeor)`;
+        document.getElementById('outTarget').textContent = `${targetMid.toLocaleString('en-IN')} kcal`;
+        document.getElementById('outTargetRange').textContent = `Safe range: ${targetLow.toLocaleString('en-IN')}–${targetHigh.toLocaleString('en-IN')} kcal`;
+
+        let refWt = wt;
+        let usedAdjusted = false;
+        if (bmi >= 30) {
+          const idealWt = 24 * m * m;
+          refWt = idealWt + 0.25 * (wt - idealWt);
+          usedAdjusted = true;
+        }
+
+        const pMin = Math.round(refWt * 0.8);
+        const pMax = Math.round(refWt * 1.2);
+        const fMin = Math.round(refWt * 0.6);
+        const fMax = Math.round(refWt * 0.8);
+
+        document.getElementById('outProtein').textContent = `${pMin} – ${pMax} g / day`;
+        document.getElementById('outProteinNote').textContent = usedAdjusted
+          ? `Using Adjusted Reference Weight (${refWt.toFixed(1)} kg for BMI ≥ 30) so protein targets stay realistic and sustainable.`
+          : `Based on actual weight (${wt.toFixed(1)} kg). Protects lean muscle & reduces hunger.`;
+
+        const wholeMin = Math.max(10, fMin - 20);
+        const wholeMax = Math.max(15, fMax - 15);
+        document.getElementById('outFats').textContent = `${fMin} – ${fMax} g / day`;
+        document.getElementById('outFatsBreakdown').innerHTML =
+          `Split: <strong>15–20g Measured Cooking Fat</strong> (3–4 tsp oil/ghee) + <strong>${wholeMin}–${wholeMax}g Whole-Food Fats</strong> (curd, paneer, whole eggs, ground alsi, walnuts).` +
+          (usedAdjusted ? ` <em>(Ref weight: ${refWt.toFixed(1)} kg)</em>` : '');
+
+        const waterL = ((wt * 35) / 1000).toFixed(1);
+        document.getElementById('outWater').textContent = `${waterL} L / day`;
+        document.getElementById('outSteps').textContent = bmi >= 30
+          ? 'Start 4,000–6,000 flat steps → build to 8,000'
+          : 'Target: 7,500–10,000 steps / day';
+      }
+
+      [calcSex, calcAge, calcWeight, calcHeightCm, calcHeightFt, calcHeightIn, calcActivity].forEach(el => {
+        el.addEventListener('input', updateCalculator);
+        el.addEventListener('change', updateCalculator);
+      });
+      updateCalculator();
+
+      /* ----------------------------------------------------------------------
+         6. SECTION 5: 4 DEMOGRAPHIC WORKOUTS (TOP 4 BUTTONS — 1 GROUP SHOWN)
+         ---------------------------------------------------------------------- */
+      const DEMOGRAPHIC_GROUPS = [
+        {
+          id: 'young-men',
+          badge: 'Tab 1 • Young Men (18–45)',
+          badgeClass: 'badge-blue',
+          title: 'Young Men (18–45 yrs) — Strength, Blood Sugar & Posture',
+          subtitle: 'Start with the core 4 moves, then add Reverse Lunges & Bird Dog as you get stronger.',
+          exercises: [
+            {
+              name: '1. Chair / Bodyweight Squats',
+              reps: '3 × 10–15 reps',
+              cue: 'Stand feet shoulder-width apart, sit hips back to lightly tap a chair (or thighs parallel), drive up through heels.',
+              url: 'https://www.youtube.com/watch?v=GIz1C3yfE1s',
+              caution: 'Acute knee swelling/meniscus tear, severe kneecap pain, or BMI 30–32+ in Month 1 (swap to Glute Bridges).'
+            },
+            {
+              name: '2. Incline / Wall-to-Floor Push-Ups',
+              reps: '3 × 8–15 reps',
+              cue: 'Start on a wall or kitchen counter; progress lower as 15 reps feel easy. Keep body in one straight plank line.',
+              url: 'https://www.youtube.com/watch?v=wIPJvBQs7RA',
+              caution: 'Acute wrist fracture/carpal tunnel flare-up, rotator cuff tear, or breath-holding with high BP (exhale on push).'
+            },
+            {
+              name: '3. Prone W-Lifts',
+              reps: '3 × 10–12 (2s hold)',
+              cue: 'Lie face down on a mat or firm bed, bend elbows into a "W", and squeeze shoulder blades together for 2 seconds.',
+              url: 'https://www.youtube.com/watch?v=lWta671_6mE',
+              caution: 'Acute lower-back disc pain when lying face down or severe neck strain (swap to Seated Shoulder Blade Squeezes).'
+            },
+            {
+              name: '4. Glute Bridges',
+              reps: '3 × 12–15 reps',
+              cue: 'Lie on your back with knees bent, drive through heels to lift hips into a straight line, squeeze glutes 1–2 seconds.',
+              url: 'https://www.youtube.com/watch?v=X_IGw8U_e38',
+              caution: 'Lower-back pinching from over-arching the lumbar spine (keep ribs tucked and stop at a straight line).'
+            },
+            {
+              name: '5. Progression: Reverse Lunges',
+              reps: '3 × 8–10 / leg',
+              cue: 'Step one foot smoothly backward, lower back knee with control, push through front heel to stand.',
+              url: 'https://www.youtube.com/watch?v=w7pyyqLorJ4',
+              caution: 'Knee osteoarthritis, BMI 30+ in Month 1, or unstable balance/vertigo.'
+            },
+            {
+              name: '6. Progression: Bird Dog',
+              reps: '3 × 8 / side (3s hold)',
+              cue: 'On hands and knees with a flat back, slowly extend opposite arm and leg without twisting hips.',
+              url: 'https://www.youtube.com/watch?v=xEDnlOxeJH4',
+              caution: 'Painful wrists on the floor (use fists or forearms) or tender knees on hard tile (pad with a folded towel).'
+            }
+          ]
+        },
+        {
+          id: 'older-men',
+          badge: 'Tab 2 • Older Men (45+ / Seniors)',
+          badgeClass: 'badge-teal',
+          title: 'Older Men (45+ / Seniors) — Joint-Safe Strength & Fall Prevention',
+          subtitle: 'Protects muscle mass (anti-sarcopenia), balance, and posture with zero high-impact joint shock.',
+          exercises: [
+            {
+              name: '1. Supported Chair Squats',
+              reps: '3 × 8–12 reps',
+              cue: 'Use a sturdy, non-rolling dining chair against a wall. Stand smoothly through heels and sit back down slowly.',
+              url: 'https://www.youtube.com/watch?v=OViE2ghEop0',
+              caution: 'Orthostatic dizziness upon standing (rise slowly near a counter), severe knee arthritis, or recent hip/knee surgery.'
+            },
+            {
+              name: '2. Wall Push-Ups',
+              reps: '3 × 10–15 reps',
+              cue: 'Hands at chest height on a wall, step feet back slightly, bend elbows with control and push back while exhaling.',
+              url: 'https://www.youtube.com/watch?v=YWw-3rGaoT0',
+              caution: 'Frozen shoulder, acute rotator cuff tear, or unstable chest tightness.'
+            },
+            {
+              name: '3. Seated Shoulder Blade Squeezes',
+              reps: '3 × 10–12 (5s hold)',
+              cue: 'Sit tall in a chair, pull shoulders down away from ears, and gently pinch shoulder blades together for 5 seconds.',
+              url: 'https://www.youtube.com/watch?v=ouRhQE2iOI8',
+              caution: 'Acute pinched neck nerve causing shooting arm pain or numbness.'
+            },
+            {
+              name: '4. Standing Heel / Calf Raises (Holding Chair)',
+              reps: '3 × 10–15 reps',
+              cue: 'Hold the back of a sturdy chair or kitchen counter, rise slowly onto the balls of both feet, pause, lower slowly.',
+              url: 'https://www.youtube.com/watch?v=MW2WG5l-fYE',
+              caution: 'Severe foot numbness (neuropathy) without sturdy support, acute Achilles tendonitis, or sharp heel pain.'
+            },
+            {
+              name: '5. Lying Glute Bridges (Firm Bed or Mat)',
+              reps: '3 × 10–12 reps',
+              cue: 'Perform on a firm mattress if getting off the floor is hard. Push through heels to lift hips gently.',
+              url: 'https://www.youtube.com/watch?v=R6n608M3czU',
+              caution: 'Acute lumbar facet joint pain or dizziness when lying flat (place a thin pillow under head).'
+            }
+          ]
+        },
+        {
+          id: 'young-women',
+          badge: 'Tab 3 • Young Women (18–45)',
+          badgeClass: 'badge-purple',
+          title: 'Young Women (18–45 yrs) — Glutes, Bone Strength & Zero Bulkiness',
+          subtitle: 'Builds lifelong bone density, posture, and core stability—women have 10–15x less testosterone, so strength training never makes you bulky.',
+          exercises: [
+            {
+              name: '1. Chair Squats',
+              reps: '3 × 12–15 reps',
+              cue: 'Sit back slowly to tap a chair, inhale down, exhale smoothly as you stand up through heels.',
+              url: 'https://www.youtube.com/watch?v=GIz1C3yfE1s',
+              caution: 'Acute knee pain, unmanaged pelvic floor heaviness (exhale on effort), or late pregnancy without doctor clearance.'
+            },
+            {
+              name: '2. Wall / Kitchen-Counter Incline Push-Ups',
+              reps: '3 × 8–12 reps',
+              cue: 'Hands on a wall or kitchen counter, keep core gently braced so hips never sag.',
+              url: 'https://www.youtube.com/watch?v=wIPJvBQs7RA',
+              caution: 'Wrist pain/ganglion cyst (use a higher wall angle) or unhealed postpartum diastasis recti if belly domes.'
+            },
+            {
+              name: '3. Prone W-Lifts',
+              reps: '3 × 10–12 (2s hold)',
+              cue: 'Lie face down, lift chest slightly, bend elbows into a "W", squeeze upper back for 2 seconds.',
+              url: 'https://www.youtube.com/watch?v=QdGTI4Lshg4',
+              caution: 'Pregnancy (skip lying face down) or acute lower-back/neck pain.'
+            },
+            {
+              name: '4. Glute Bridges',
+              reps: '3 × 12–15 reps',
+              cue: 'Drive through heels to lift hips into a straight line and squeeze glutes for 2 seconds at the top.',
+              url: 'https://www.youtube.com/watch?v=X_IGw8U_e38',
+              caution: '2nd/3rd trimester pregnancy (avoid lying flat on back) or lower-back pinching from over-arching.'
+            },
+            {
+              name: '5. Bird Dog Core Stability',
+              reps: '3 × 8 / side (3s hold)',
+              cue: 'Extend opposite arm and leg slowly while keeping lower back flat and hips level.',
+              url: 'https://www.youtube.com/watch?v=xEDnlOxeJH4',
+              caution: 'Wrist discomfort on all fours (use fists/forearms) or knee tenderness on hard floors.'
+            }
+          ]
+        },
+        {
+          id: 'older-women',
+          badge: 'Tab 4 • Older Women (45+ / Post-Menopause)',
+          badgeClass: 'badge-amber',
+          title: 'Older Women (45+ / Post-Menopause & Seniors) — Bone Density & Spine-Safe',
+          subtitle: 'Osteoporosis-friendly bone loading for hips, wrists, and spine with zero spinal-flexion crunches.',
+          exercises: [
+            {
+              name: '1. Chair Squats',
+              reps: '3 × 8–12 reps',
+              cue: 'Use a sturdy non-rolling chair. Stand up smoothly through heels and sit back slowly over 3 seconds.',
+              url: 'https://www.youtube.com/watch?v=OViE2ghEop0',
+              caution: 'Severe knee arthritis pain, vertigo without counter support, or recent hip replacement without physio clearance.'
+            },
+            {
+              name: '2. Wall Push-Ups',
+              reps: '3 × 10–12 reps',
+              cue: 'Gentle, safe bone loading for wrists and arms. Keep body straight and exhale as you push away from the wall.',
+              url: 'https://www.youtube.com/watch?v=YWw-3rGaoT0',
+              caution: 'Prior osteoporotic wrist fracture (use forearm wall plank), acute shoulder bursitis, or uncontrolled high BP.'
+            },
+            {
+              name: '3. Seated Shoulder Blade Squeezes (Osteoporosis Safe)',
+              reps: '3 × 10–12 (5s hold)',
+              cue: 'Sit tall, pull shoulders back and down to counter forward stooping without flexing the spine.',
+              url: 'https://www.youtube.com/watch?v=Yf1_zh6KCD8',
+              caution: 'Acute neck nerve pain radiating down the arm.'
+            },
+            {
+              name: '4. Standing Heel Raises (With Chair Support)',
+              reps: '3 × 10–15 reps',
+              cue: 'Hold a sturdy chair or counter, rise onto balls of feet slowly to strengthen ankles and prevent falls.',
+              url: 'https://www.youtube.com/watch?v=dV4Yjv-gsyY',
+              caution: 'Vertigo/unsteady balance without sturdy support or active heel/Achilles pain.'
+            },
+            {
+              name: '5. Lying Glute Bridges',
+              reps: '3 × 10–12 reps',
+              cue: 'Perform on a firm mattress if floor transitions are difficult. Lift hips gently to a straight line.',
+              url: 'https://www.youtube.com/watch?v=R6n608M3czU',
+              caution: 'Acute lower-back pain or difficulty getting off the floor (use firm bed).'
+            },
+            {
+              name: '6. Bird Dog (Modified Spine-Safe)',
+              reps: '3 × 6–8 / side',
+              cue: 'Builds deep core stability with a completely neutral spine—safely replaces crunches.',
+              url: 'https://www.youtube.com/watch?v=_1j_HWknGLg',
+              caution: 'Severe wrist/knee arthritis on floor (do standing with hands on a kitchen counter, extending one leg back).'
+            }
+          ]
+        }
+      ];
+
+      const demoContainer = document.getElementById('demographicWorkoutsContainer');
+      demoContainer.innerHTML = DEMOGRAPHIC_GROUPS.map((group, idx) => `
+        <div class="demo-group-wrapper searchable-block ${idx === 0 ? '' : 'hidden-group'}" id="group-${group.id}" data-demo-group="${group.id}" data-title="${escapeHtml(group.title)}">
+          <div class="demo-group-header">
+            <div>
+              <span class="badge ${group.badgeClass}" style="margin-bottom:5px;">${escapeHtml(group.badge)}</span>
+              <h3 class="demo-group-title">${escapeHtml(group.title)}</h3>
+              <p style="font-size:0.84rem;color:var(--text-secondary);margin-top:2px;">${escapeHtml(group.subtitle)}</p>
+            </div>
+            <span class="badge badge-teal">2–3x / Week • 3 Rounds</span>
+          </div>
+          <div class="grid-2">
+            ${group.exercises.map((ex, i) => `
+              <article class="exercise-card searchable-block" id="ex-${group.id}-${i}" data-title="${escapeHtml(group.badge + ' — ' + ex.name)}">
+                <div>
+                  <div class="ex-top">
+                    <h4 class="ex-title">${escapeHtml(ex.name)}</h4>
+                    <span class="badge badge-green">${escapeHtml(ex.reps)}</span>
+                  </div>
+                  <p class="ex-cue" style="margin-top:6px;"><strong>Form:</strong> ${escapeHtml(ex.cue)}</p>
+                </div>
+                <div class="caution-box">
+                  <strong>⚠️ Who Should NOT Do:</strong>
+                  ${escapeHtml(ex.caution)}
+                </div>
+                <div>
+                  <a href="${escapeHtml(ex.url)}" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ Watch Form Demo on YouTube</a>
+                </div>
+              </article>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+
+      const demoFilterBtns = document.querySelectorAll('.demo-filter-btn');
+      const demoGroupEls = document.querySelectorAll('.demo-group-wrapper');
+
+      function selectDemographicGroup(groupId) {
+        demoFilterBtns.forEach(b => b.classList.toggle('active', b.dataset.demoFilter === groupId));
+        demoGroupEls.forEach(grp => {
+          grp.classList.toggle('hidden-group', grp.dataset.demoGroup !== groupId);
+        });
+      }
+
+      demoFilterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          selectDemographicGroup(btn.dataset.demoFilter);
+        });
+      });
+
+      // Interactive Senior Pre-Workout Safety Checklist (In-Memory Only)
+      const SENIOR_CHECK_ITEMS = [
+        { id: 'sc1', text: 'Sturdy, non-rolling chair placed securely against a wall (or kitchen counter within reach)' },
+        { id: 'sc2', text: 'Wearing non-slip cushioned shoes (or safe barefoot grip on non-slip mat)' },
+        { id: 'sc3', text: 'Glass of water nearby (and light snack if on diabetes/BP medications)' },
+        { id: 'sc4', text: 'Exhaling smoothly on every push/stand (never holding breath)' },
+        { id: 'sc5', text: 'Ready to stop immediately at any sharp joint pain, chest tightness, or dizziness' }
+      ];
+
+      let seniorCheckState = {};
+      const seniorCheckEl = document.getElementById('seniorSafetyChecklist');
+      const seniorCheckBadge = document.getElementById('seniorCheckBadge');
+
+      function renderSeniorChecklist() {
+        let done = 0;
+        seniorCheckEl.innerHTML = SENIOR_CHECK_ITEMS.map(item => {
+          const checked = Boolean(seniorCheckState[item.id]);
+          if (checked) done++;
+          return `
+            <label class="check-row ${checked ? 'checked' : ''}">
+              <input type="checkbox" data-senior-id="${item.id}" ${checked ? 'checked' : ''} />
+              <span>${escapeHtml(item.text)}</span>
+            </label>
+          `;
+        }).join('');
+        seniorCheckBadge.textContent = `${done} / ${SENIOR_CHECK_ITEMS.length} Checked`;
+        seniorCheckBadge.className = done === SENIOR_CHECK_ITEMS.length ? 'badge badge-green' : 'badge badge-teal';
+      }
+
+      seniorCheckEl.addEventListener('change', (e) => {
+        const id = e.target.dataset.seniorId;
+        if (!id) return;
+        seniorCheckState[id] = e.target.checked;
+        renderSeniorChecklist();
+      });
+
+      document.getElementById('resetSeniorCheckBtn').addEventListener('click', () => {
+        seniorCheckState = {};
+        renderSeniorChecklist();
+        showToast('Senior safety checklist reset.');
+      });
+      renderSeniorChecklist();
+
+      /* ----------------------------------------------------------------------
+         7. LIVE CROSS-SECTION SEARCH BAR
+         ---------------------------------------------------------------------- */
+      const searchInput = document.getElementById('globalSearch');
+      const clearSearchBtn = document.getElementById('clearSearchBtn');
+      const searchPanel = document.getElementById('searchResultsPanel');
+      const searchResultsList = document.getElementById('searchResultsList');
+      const searchCountText = document.getElementById('searchCountText');
+
+      function highlightText(text, query) {
+        const safe = escapeHtml(text);
+        const escapedQ = query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        return safe.replace(new RegExp(`(${escapedQ})`, 'gi'), '<mark>$1</mark>');
+      }
+
+      function snippetText(fullText, query) {
+        const clean = fullText.replace(/\s+/g, ' ').trim();
+        const idx = clean.toLowerCase().indexOf(query.toLowerCase());
+        if (idx === -1) return clean.slice(0, 140) + (clean.length > 140 ? '…' : '');
+        const start = Math.max(0, idx - 50);
+        const end = Math.min(clean.length, idx + query.length + 90);
+        return (start > 0 ? '…' : '') + clean.slice(start, end) + (end < clean.length ? '…' : '');
+      }
+
+      function runSearch() {
+        const q = searchInput.value.trim();
+        clearSearchBtn.classList.toggle('visible', q.length > 0);
+        if (q.length < 2) {
+          searchPanel.classList.remove('open');
+          return;
+        }
+
+        const hits = [];
+        document.querySelectorAll('.searchable-block').forEach(el => {
+          const title = el.dataset.title || 'Playbook Item';
+          const text = el.textContent || '';
+          if (title.toLowerCase().includes(q.toLowerCase()) || text.toLowerCase().includes(q.toLowerCase())) {
+            hits.push({ id: el.id, title, snippet: snippetText(text, q) });
+          }
+        });
+
+        searchCountText.textContent = `${hits.length} match${hits.length === 1 ? '' : 'es'} for "${q}"`;
+        if (hits.length === 0) {
+          searchResultsList.innerHTML = '<div style="font-size:0.85rem;color:var(--text-muted);padding:6px 0;">No matches found. Try "phulka", "height", "BMI", "essential fats", "seniors", or "PCOS".</div>';
+        } else {
+          searchResultsList.innerHTML = hits.map(h => `
+            <div class="search-hit">
+              <div>
+                <div class="search-hit-title">${highlightText(h.title, q)}</div>
+                <div class="search-hit-snippet">${highlightText(h.snippet, q)}</div>
+              </div>
+              <button class="btn btn-sm btn-primary" data-jump-id="${escapeHtml(h.id)}">Jump →</button>
+            </div>
+          `).join('');
+        }
+        searchPanel.classList.add('open');
+      }
+
+      searchInput.addEventListener('input', runSearch);
+
+      function clearSearch() {
+        searchInput.value = '';
+        clearSearchBtn.classList.remove('visible');
+        searchPanel.classList.remove('open');
+      }
+
+      clearSearchBtn.addEventListener('click', clearSearch);
+      document.getElementById('closeSearchPanelBtn').addEventListener('click', clearSearch);
+
+      searchResultsList.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-jump-id]');
+        if (!btn) return;
+        const target = document.getElementById(btn.dataset.jumpId);
+        searchPanel.classList.remove('open');
+        if (target) {
+          const parentGroup = target.closest('.demo-group-wrapper');
+          if (parentGroup && parentGroup.dataset.demoGroup) {
+            selectDemographicGroup(parentGroup.dataset.demoGroup);
+          }
+          target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          target.classList.remove('flash-focus');
+          void target.offsetWidth;
+          target.classList.add('flash-focus');
+        }
+      });
+
+      /* ----------------------------------------------------------------------
+         8. SAVE OFFLINE .HTML & PRINT
+         ---------------------------------------------------------------------- */
+      document.getElementById('downloadHtmlBtn').addEventListener('click', () => {
+        try {
+          const wasOpen = searchPanel.classList.contains('open');
+          searchPanel.classList.remove('open');
+          const html = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+          if (wasOpen) searchPanel.classList.add('open');
+
+          const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'fat_loss_coaching_playbook.html';
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          URL.revokeObjectURL(url);
+          showToast('Saved offline playbook (.html)!');
+        } catch (err) {
+          showToast('Press Ctrl+S / Cmd+S to save this file.');
+        }
+      });
+
+      document.getElementById('printBtn').addEventListener('click', () => window.print());
+
+      updateScrollSpy();
+    })();
+  </script>
+</body>
+</html>
